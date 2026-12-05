@@ -7,13 +7,74 @@ st.set_page_config(page_title="Vastu AI | Understand Your Space", page_icon="üè
 
 st.markdown("""
 <style>
-[data-testid="stAppViewContainer"] {background: linear-gradient(180deg,#f8f7f2 0%,#f3f5f1 100%);}
-.block-container {max-width: 1120px; padding-top: 2.2rem; padding-bottom: 3rem;}
-.hero {padding: 2.4rem 2.5rem; border-radius: 24px; background: linear-gradient(120deg,#173d32,#326a52); color: white; margin-bottom: 1.4rem;}
-.hero h1 {color:white; font-size:3rem; margin-bottom:.5rem;}
-.hero p {color:#e1eee5; font-size:1.15rem; max-width:800px;}
-.small-note {color:#647067; font-size:.9rem;}
-.stButton button {border-radius:12px; min-height:3rem; font-weight:600;}
+
+/* Main background */
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(180deg, #f8f7f2 0%, #edf2ed 100%);
+}
+
+/* Main content width */
+.block-container {
+    max-width: 1120px;
+    padding-top: 2.2rem;
+    padding-bottom: 3rem;
+}
+
+/* Hero section */
+.hero {
+    padding: 2.4rem 2.5rem;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #173d32, #326a52);
+    color: #ffffff;
+    margin-bottom: 1.4rem;
+}
+
+.hero h1 {
+    color: #ffffff !important;
+    font-size: 3rem;
+    margin-bottom: .5rem;
+}
+
+.hero p {
+    color: #e1eee5 !important;
+    font-size: 1.15rem;
+    max-width: 800px;
+}
+
+/* Main headings */
+[data-testid="stAppViewContainer"] h1,
+[data-testid="stAppViewContainer"] h2,
+[data-testid="stAppViewContainer"] h3 {
+    color: #173d32 !important;
+    font-weight: 700;
+}
+
+/* Report text */
+[data-testid="stAppViewContainer"] p,
+[data-testid="stAppViewContainer"] li,
+[data-testid="stAppViewContainer"] label {
+    color: #26352d !important;
+    opacity: 1 !important;
+}
+
+/* Small notes */
+.small-note {
+    color: #526257 !important;
+    font-size: .9rem;
+}
+
+/* Buttons */
+.stButton button {
+    border-radius: 12px;
+    min-height: 3rem;
+    font-weight: 600;
+}
+
+/* Report sections */
+[data-testid="stMarkdownContainer"] {
+    color: #26352d;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
